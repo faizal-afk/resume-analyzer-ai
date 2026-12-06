@@ -1,0 +1,3 @@
+# Optional: semantic matching with Sentence Transformers (SBERT).
+# Large download (PyTorch). Skip on small free-tier hosts; the app falls back to TF-IDF automatically.
+sentence-transformers>=3.0

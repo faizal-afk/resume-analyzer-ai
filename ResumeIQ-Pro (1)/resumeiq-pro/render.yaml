@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: resumeiq-pro
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 2 --timeout 120 --bind 0.0.0.0:$PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: GEMINI_API_KEY
+        sync: false          # set this in the Render dashboard
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: USE_SBERT
+        value: "0"           # set to auto only if you installed requirements-optional.txt

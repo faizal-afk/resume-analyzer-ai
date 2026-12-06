@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ResumeIQ Pro · AI Career Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="app">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">
+        <svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="20" height="16" rx="3"/><path d="M12 9V7a4 4 0 0 1 8 0v2"/><path d="M12 16h8M12 20h5"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">ResumeIQ <span>Pro</span></div>
+        <div class="brand-sub">AI Career Intelligence</div>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-nav="dashboard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Dashboard</button>
+      <button class="nav-item" data-nav="analyze"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Analyze Resume</button>
+      <button class="nav-item" data-nav="improve"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Improve with AI</button>
+      <button class="nav-item" data-nav="jobmatch"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>Job Match</button>
+      <button class="nav-item" data-nav="roadmap"><svg viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Career Roadmap</button>
+      <button class="nav-item" data-nav="builder"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume Builder</button>
+      <button class="nav-item" data-nav="history"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>History</button>
+      <button class="nav-item" data-nav="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5h0a1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
+    </nav>
+
+    <div class="ai-chip" aria-hidden="true">
+      <svg viewBox="0 0 120 90" width="120" height="90">
+        <defs><linearGradient id="chipg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+        <polygon points="60,10 108,38 60,66 12,38" fill="url(#chipg)" opacity=".95"/>
+        <polygon points="12,38 60,66 60,78 12,50" fill="#4c1d95"/>
+        <polygon points="108,38 60,66 60,78 108,50" fill="#312e81"/>
+        <text x="60" y="45" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Inter,sans-serif">AI</text>
+      </svg>
+    </div>
+
+    <div class="powered">
+      <div class="powered-title">Powered by AI</div>
+      <ul>
+        <li>NLP (Resume Understanding)</li>
+        <li>Semantic Matching (SBERT)</li>
+        <li>ATS Scoring</li>
+        <li>LLM (Gemini) Feedback</li>
+        <li>Skill Gap Analysis</li>
+        <li>Career Recommendations</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main class="main">
+    <header class="topbar">
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="Search job roles, skills, or companies..." list="roleList" autocomplete="off">
+        <datalist id="roleList">{% for r in roles %}<option value="{{ r }}">{% endfor %}</datalist>
+      </label>
+      <button class="icon-btn" id="bellBtn" title="Notifications" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><i class="dot" id="bellDot"></i></button>
+      <button class="user" id="userBtn"><span class="avatar" id="userAvatar">G</span><span id="userName">Guest</span><svg viewBox="0 0 24 24" width="14" height="14"><path d="M6 9l6 6 6-6"/></svg></button>
+    </header>
+
+    <section class="page-head">
+      <div>
+        <h1><svg class="spark" viewBox="0 0 24 24" width="30" height="30"><path d="M12 2l2.2 6.3L21 10l-5.3 3.6L17 20l-5-3.8L7 20l1.3-6.4L3 10l6.8-1.7z" fill="#a78bfa" stroke="#c4b5fd" stroke-width=".6"/></svg>AI Resume Analysis</h1>
+        <p>Get ATS insights, skill analysis, and a personalized career roadmap.</p>
+      </div>
+      <div class="head-actions">
+        <select id="roleSelect" class="select" title="Target role">
+          <option value="">Auto (best match)</option>
+          {% for r in roles %}<option value="{{ r }}">{{ r }}</option>{% endfor %}
+        </select>
+        <button class="btn-primary" id="uploadBtn"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload New Resume</button>
+      </div>
+    </section>
+
+    <div class="banner" id="emptyBanner">
+      <div><strong>No resume analysed yet.</strong> Upload a PDF / DOCX / TXT resume (or try the sample) to see your ATS score, skill gaps and roadmap.</div>
+      <div class="banner-actions">
+        <button class="btn-ghost" id="sampleBtn">Try sample resume</button>
+        <button class="btn-primary small" id="bannerUpload">Upload resume</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <!-- AI Analysis Summary -->
+      <section class="card summary" id="card-summary">
+        <h3 class="center">AI Analysis Summary</h3>
+        <div class="summary-body">
+          <div class="gauge">
+            <svg viewBox="0 0 200 180" width="100%">
+              <defs>
+                <linearGradient id="gaugeG" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#6d7bff"/><stop offset="1" stop-color="#22d3ee"/>
+                </linearGradient>
+              </defs>
+              <path d="M 43.43 156.57 A 80 80 0 1 1 156.57 156.57" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="16" stroke-linecap="round"/>
+              <path id="gaugeArc" d="M 43.43 156.57 A 80 80 0 1 1 156.57 156.57" fill="none" stroke="url(#gaugeG)" stroke-width="16" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="377"/>
+            </svg>
+            <div class="gauge-center">
+              <div class="gauge-score"><span id="atsScore">--</span><small>%</small></div>
+              <div class="gauge-label">ATS Score</div>
+              <div class="pill" id="atsPill"><svg viewBox="0 0 24 24" width="13" height="13"><circle cx="12" cy="12" r="10" fill="#22c55e"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span id="atsLabel">Waiting for resume</span></div>
+            </div>
+          </div>
+          <ul class="checklist" id="summaryList">
+            <li class="info"><i></i>Upload a resume to start</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Role Match -->
+      <section class="card rolematch" id="card-jobmatch">
+        <div class="rm-left">
+          <h3><svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>Role Match</h3>
+          <p class="muted small">Top matching job roles for your profile</p>
+          <div class="bars" id="roleBars"></div>
+        </div>
+        <div class="robot" aria-hidden="true">
+          <svg viewBox="0 0 140 150" width="140" height="150">
+            <defs><radialGradient id="rg" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#8b9cf7"/></radialGradient></defs>
+            <line x1="70" y1="10" x2="70" y2="24" stroke="#a5b4fc" stroke-width="3"/><circle cx="70" cy="8" r="5" fill="#22d3ee"/>
+            <rect x="28" y="24" width="84" height="62" rx="26" fill="url(#rg)"/>
+            <rect x="38" y="36" width="64" height="38" rx="17" fill="#0b1030"/>
+            <circle cx="56" cy="55" r="6.5" fill="#22d3ee"><animate attributeName="r" values="6.5;5;6.5" dur="3s" repeatCount="indefinite"/></circle>
+            <circle cx="84" cy="55" r="6.5" fill="#22d3ee"><animate attributeName="r" values="6.5;5;6.5" dur="3s" repeatCount="indefinite"/></circle>
+            <rect x="22" y="46" width="8" height="18" rx="4" fill="#a5b4fc"/><rect x="110" y="46" width="8" height="18" rx="4" fill="#a5b4fc"/>
+            <rect x="40" y="90" width="60" height="34" rx="14" fill="url(#rg)"/>
+            <rect x="48" y="118" width="46" height="8" rx="3" fill="#1e1b4b"/>
+            <rect x="52" y="102" width="36" height="14" rx="3" fill="#0b1030"/><text x="70" y="113" font-size="9" text-anchor="middle" fill="#22d3ee" font-family="monospace">&lt;/&gt;</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Skill Analysis -->
+      <section class="card skills" id="card-skills">
+        <h3><svg viewBox="0 0 24 24" class="ico"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5M3 17.5l9 5 9-5" opacity=".6"/></svg>Skill Analysis</h3>
+        <p class="muted small" id="skillSub">Your skills vs. required skills</p>
+        <div class="skills-body">
+          <ul class="legend">
+            <li><i class="sq green"></i><span id="legendHave">Your Skills (0)</span></li>
+            <li><i class="sq purple"></i><span id="legendMiss">Missing Skills (0)</span></li>
+          </ul>
+          <svg id="radar" viewBox="0 0 300 230" class="radar"></svg>
+        </div>
+      </section>
+
+      <!-- Missing skills -->
+      <section class="card missing" id="card-missing">
+        <h3><svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>Missing Skills to Learn</h3>
+        <div class="chips" id="missingList"><div class="muted small">Nothing yet.</div></div>
+      </section>
+
+      <!-- Improvements -->
+      <section class="card improve" id="card-improve">
+        <h3><svg viewBox="0 0 24 24" class="ico"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>AI Improvement Suggestions <span class="src" id="suggestSrc"></span></h3>
+        <ul class="checklist tight" id="suggestList"><li class="info"><i></i>Suggestions appear after analysis.</li></ul>
+      </section>
+
+      <!-- Resume Preview -->
+      <section class="card preview" id="card-preview">
+        <h3><svg viewBox="0 0 24 24" class="ico"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>AI Resume Preview</h3>
+        <div class="paper" id="paper">
+          <div class="paper-head"><span class="paper-av"></span><div><b id="pvName">Your Name</b><small id="pvRole">Target role</small></div></div>
+          <div class="paper-cols">
+            <div class="pc-left">
+              <h5>Summary</h5><p id="pvSummary" class="ph"></p>
+              <h5>Skills</h5><div class="pv-chips" id="pvSkills"></div>
+            </div>
+            <div class="pc-right">
+              <h5>Projects</h5><p id="pvProjects" class="ph"></p>
+              <h5>Experience</h5><p id="pvExp" class="ph"></p>
+            </div>
+          </div>
+        </div>
+        <button class="btn-primary block" id="downloadBtn"><svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>Download Optimized Resume</button>
+      </section>
+
+      <!-- Job recommendations -->
+      <section class="card jobs" id="card-jobs">
+        <h3><svg viewBox="0 0 24 24" class="ico"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>Job Recommendations</h3>
+        <p class="muted small">Top job roles based on your resume</p>
+        <div class="joblist" id="jobList"></div>
+      </section>
+
+      <!-- Roadmap -->
+      <section class="card roadmap" id="card-roadmap">
+        <h3><svg viewBox="0 0 24 24" class="ico"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Personalized Learning Roadmap</h3>
+        <p class="muted small">A structured plan to bridge your skill gaps and get job-ready.</p>
+        <div class="steps" id="steps"></div>
+      </section>
+    </div>
+
+    <footer class="foot">ResumeIQ Pro · AI-Powered Career Intelligence Platform · Scores are heuristic guidance, not a guarantee of ATS results.</footer>
+  </main>
+</div>
+
+<!-- ============ MODALS ============ -->
+<div class="modal" id="uploadModal" hidden>
+  <div class="modal-card">
+    <button class="modal-x" data-close aria-label="Close">×</button>
+    <h2>Analyze your resume</h2>
+    <label class="drop" id="drop">
+      <input type="file" id="fileInput" accept=".pdf,.docx,.txt" hidden>
+      <svg viewBox="0 0 24 24" width="34" height="34"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+      <div><b>Drop your resume here</b> or click to browse</div>
+      <small id="fileName">PDF, DOCX or TXT · max 5 MB</small>
+    </label>
+    <div class="or">or paste resume text</div>
+    <textarea id="pasteText" rows="5" placeholder="Paste your resume text here..."></textarea>
+    <div class="row">
+      <div class="field"><label>Target role</label>
+        <select id="modalRole" class="select full"><option value="">Auto (best match)</option>{% for r in roles %}<option value="{{ r }}">{{ r }}</option>{% endfor %}</select>
+      </div>
+    </div>
+    <details class="jd"><summary>Optional: paste a job description to match against</summary>
+      <textarea id="jdText" rows="4" placeholder="Paste a job description..."></textarea>
+    </details>
+    <div class="modal-actions">
+      <button class="btn-ghost" data-close>Cancel</button>
+      <button class="btn-primary" id="analyzeBtn">Analyze</button>
+    </div>
+    <p class="err" id="uploadErr" hidden></p>
+  </div>
+</div>
+
+<div class="modal" id="historyModal" hidden>
+  <div class="modal-card">
+    <button class="modal-x" data-close aria-label="Close">×</button>
+    <h2>Analysis history</h2>
+    <div id="historyList" class="history"></div>
+    <div class="modal-actions"><button class="btn-ghost" id="clearHistory">Clear history</button><button class="btn-primary" data-close>Close</button></div>
+  </div>
+</div>
+
+<div class="modal" id="settingsModal" hidden>
+  <div class="modal-card narrow">
+    <button class="modal-x" data-close aria-label="Close">×</button>
+    <h2>Settings</h2>
+    <div class="field"><label>Display name</label><input id="setName" class="input" placeholder="Your name" maxlength="30"></div>
+    <div class="field"><label>Default target role</label>
+      <select id="setRole" class="select full"><option value="">Auto (best match)</option>{% for r in roles %}<option value="{{ r }}">{{ r }}</option>{% endfor %}</select></div>
+    <p class="muted small">Gemini feedback: <b>{{ 'enabled' if ai_enabled else 'not configured (set GEMINI_API_KEY)' }}</b></p>
+    <div class="modal-actions"><button class="btn-ghost" data-close>Cancel</button><button class="btn-primary" id="saveSettings">Save</button></div>
+  </div>
+</div>
+
+<div class="loading" id="loading" hidden><div class="spinner"></div><div id="loadingText">Analyzing your resume…</div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

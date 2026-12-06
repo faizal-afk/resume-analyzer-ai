@@ -1,0 +1,32 @@
+Arjun Kumar
+arjun.kumar@example.com | +91 98765 43210 | github.com/arjunkumar | linkedin.com/in/arjunkumar
+
+SUMMARY
+Final year B.Tech Computer Science student interested in artificial intelligence and data driven applications.
+
+SKILLS
+Python, Machine Learning, Deep Learning, NLP, TensorFlow, SQL, Git, Pandas, NumPy, Scikit-learn, Flask, Data Preprocessing
+
+PROJECTS
+Road Damage Detection System
+- Built a deep learning model with TensorFlow to detect potholes and cracks in road images, reaching 91% accuracy.
+- Preprocessed and augmented a dataset of 4,000 images using OpenCV and NumPy.
+- Created a Flask web interface so users can upload photos and view predictions.
+
+Sentiment Analysis on Product Reviews
+- Developed an NLP pipeline with TF-IDF and logistic regression using Scikit-learn.
+- Improved F1-score by 8% after tuning hyperparameters and cleaning text data.
+- Worked on visualising results with Matplotlib.
+
+EXPERIENCE
+Machine Learning Intern, Brightwave Analytics
+- Analyzed customer data with Pandas and SQL to find churn patterns.
+- Responsible for preparing weekly reports for the data team.
+- Automated data cleaning scripts that reduced manual effort by 30%.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Anna University, 2022 - 2026
+CGPA: 8.4
+
+CERTIFICATIONS
+Machine Learning Specialization, Coursera
